@@ -1,0 +1,7 @@
+
+train: C:/Users/avina/MyProjects/Moonlanding_project/craters/train/images
+val: C:/Users/avina/MyProjects/Moonlanding_project/craters/valid/images
+test: C:/Users/avina/MyProjects/Moonlanding_project/craters/test/images
+
+nc: 1
+names: ['craters']
